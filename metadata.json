@@ -1,0 +1,5 @@
+{
+  "name": "Freelance Learning Tracker",
+  "description": "A single-user demo app that helps freelancers track their learning progress, including courses, quizzes, and scheduled sessions.",
+  "requestFramePermissions": []
+}
